@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+451,27,workforce,n.,劳动力,The workforce needs retraining.,劳动力需要重新培训。
+452,27,union,n.,工会,Unions negotiated higher pay.,工会协商提高了工资。
+453,27,strike,n./v.,罢工,Workers struck for safer conditions.,工人为争取更安全的工作条件而罢工。
+454,27,occupational,adj.,职业的,Occupational hazards must be reduced.,必须减少职业危害。
+455,28,mammal,n.,哺乳动物,Whales are marine mammals.,鲸鱼是海洋哺乳动物。
+456,28,predator,n.,捕食者,Predators control prey numbers.,捕食者控制猎物的数量。
+457,28,prey,n.,猎物,Rabbits are common prey.,兔子是常见的猎物。
+458,28,nocturnal,adj.,夜行的,Owls are nocturnal hunters.,猫头鹰是夜间活动的猎手。
+459,28,germinate,v.,发芽,Seeds germinate in spring.,种子在春天发芽。
+460,28,photosynthesis,n.,光合作用,Photosynthesis produces oxygen.,光合作用产生氧气。
+461,28,ecosystem balance,n.,生态平衡,Predators maintain ecosystem balance.,捕食者维持生态平衡。
+462,28,poaching,n.,偷猎,Poaching reduced elephant numbers.,偷猎导致大象数量减少。
+463,28,sanctuary,n.,保护区,The sanctuary shelters injured animals.,该保护区收容受伤的动物。
+464,28,reintroduction,n., reintroduction 再引入,Reintroduction restored wolves.,再引入措施恢复了狼群。
+465,28,food chain,n.,食物链,Pollution disrupts the food chain.,污染扰乱了食物链。
+466,28,symbiosis,n.,共生,Symbiosis benefits both species.,共生关系使两个物种都受益。
+467,28,territorial,adj.,有领地意识的,Territorial animals defend space.,有领地意识的动物会保卫自己的空间。
+468,29,loan,n.,贷款,Students take education loans.,学生会申请教育贷款。
+469,29,collateral,n.,抵押品,Property serves as collateral.,房产可作为抵押品。
+470,29,dividend,n.,股息,Shareholders receive dividends.,股东会获得股息。
+471,29,stock market,n.,股市,The stock market fell sharply.,股市大幅下跌。
+472,29,volatility,n.,波动性,Volatility worries investors.,波动性让投资者担忧。
+473,29,speculation,n.,投机,Speculation drove prices up.,投机推动了价格上涨。
+474,29,revenue,n.,收入,Revenue exceeded targets.,收入超过了目标。
+475,29,savings,n.,储蓄,Savings rates remain low.,储蓄率仍然较低。
+476,29,pension,n.,养老金,Pensions fund retirement.,养老金为退休生活提供资金。
+477,29,premium,n.,保费,Premiums rose this year.,保费今年上涨了。
+478,29,financial literacy,n.,金融素养,Schools teach financial literacy.,学校教授金融素养。
+479,29,wealth inequality,n.,财富不平等,Wealth inequality widened.,财富不平等现象加剧了。
+480,30,specifically,adv.,具体而言,"Specifically, rural areas lag.",具体而言，农村地区发展较慢。
+481,30,undoubtedly,adv.,无疑,"Undoubtedly, reform is needed.",毫无疑问，需要进行改革。
+482,30,albeit,conj.,虽然,"Progress was slow, albeit steady.",虽然进展缓慢，但一直在稳步推进。
+483,30,on the contrary,phr.,相反,"On the contrary, evidence grew.",恰恰相反，证据越来越多。
+484,30,thus,adv., thus 因此,"Thus, the theory holds.",因此，该理论成立。
+485,30,accordingly,adv., accordingly 相应地,"Rules changed; accordingly, fees rose.",规则发生了变化，因此费用上涨了。
+486,30,to summarize,phr.,总结,"To summarize, three factors matter.",总而言之，这项政策取得了成功。
+487,30,ultimately,adv.,最终,"Ultimately, voters decide.",简而言之，成本下降了。
+488,30,on balance,phr.,总体而言,"On balance, the policy succeeded.",换句话说，我们需要合作。
+489,30,namely,adv.,即,"Two issues, namely cost and time, remain.",总的来说，结果令人鼓舞。
+490,30,to illustrate,phr.,举例说明,"To illustrate, consider Sweden.",最终，达成了协议。
+491,30,with regard to,phr.,关于,"With regard to health, gaps persist.",他的表现相对稳定。
+492,31,abundant,adj.,丰富的,Resources are abundant locally.,与此相比，城市发展更快。
+493,31,scarce,adj.,稀缺的,Talent is scarce in rural areas.,与此同时，需求持续增长。
+494,31,negligible,adj.,可忽略的,The difference is negligible.,越来越多的人开始在家工作。
+495,31,proportional,adj.,成比例的,Pay should be proportional to effort.,在某种程度上，这种担忧是合理的。
+496,31,robust,adj.,强有力的,Robust methods yield reliable data.,总体而言，公众意见积极。
+497,31,plausible,adj.,合理的,The explanation sounds plausible.,调查结果基本一致。
+498,31,tangible,adj.,有形的/明显的,Policy brought tangible benefits.,与此同时，研究仍在继续。
+499,31,intangible,adj.,无形的,Trust is an intangible asset.,值得注意的是，参与人数增加了。
+500,31,inherent,adj.,固有的,Risk is inherent in investment.,令人惊讶的是，成本下降了。

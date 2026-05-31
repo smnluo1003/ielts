@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+51,3,funding,n.,资金,Public funding for schools is limited.,学校的公共资金有限。
+52,3,scholarship,n.,奖学金,Scholarships support talented students.,奖学金支持有才华的学生。
+53,3,tuition,n.,学费,Tuition fees have risen sharply.,学费大幅上涨。
+54,3,faculty,n.,教职工,The faculty voted on the proposal.,教职员工对该提案进行了投票。
+55,3,standardized test,n.,标准化考试,Standardized tests measure basic skills.,标准化考试衡量基本技能。
+56,3,vocational,adj.,职业的,Vocational training prepares workers.,职业培训为劳动者做好准备。
+57,3,plagiarism,n.,抄袭,Universities penalize plagiarism strictly.,大学严厉处罚抄袭行为。
+58,3,accreditation,n.,认证,The program received international accreditation.,该项目获得了国际认证。
+59,4,contamination,n.,污染/玷污,Water contamination caused illness.,水污染导致了疾病。
+60,4,toxic,adj.,有毒的,Toxic waste must be treated safely.,有毒废物必须安全处理。
+61,4,solar power,n.,太阳能,Solar power is increasingly affordable.,太阳能发电越来越经济实惠。
+62,4,conservation,n.,保护/节约,Water conservation saves resources.,节约用水能够节省资源。
+63,4,sustainable,adj.,可持续的,Sustainable farming protects soil.,可持续农业保护土壤。
+64,4,ecosystem,n.,生态系统,Wetlands support fragile ecosystems.,湿地支持脆弱的生态系统。
+65,4,habitat,n.,栖息地,Urban sprawl destroys wildlife habitats.,城市蔓延破坏了野生动物栖息地。
+66,4,regulation,n.,监管,Stricter regulation reduced emissions.,更严格的监管减少了排放。
+67,4,mitigate,v.,缓解,Trees help mitigate flood risk.,树木有助于减轻洪水风险。
+68,4,alleviate,v.,减轻,Policies aim to alleviate poverty.,这些政策旨在减轻贫困。
+69,4,degrade,v.,退化,Soil quality degraded over decades.,土壤质量经过数十年逐渐退化。
+70,4,sustainable development,n.,可持续发展,Sustainable development balances growth and ecology.,可持续发展平衡增长与生态。
+71,4,organic,adj.,有机的,Organic produce costs more.,有机农产品价格更高。
+72,4,pesticide,n.,杀虫剂,Pesticides may harm beneficial insects.,农药可能伤害有益昆虫。
+73,4,reforestation,n.,重新造林,Reforestation restores damaged land.,重新造林修复受损土地。
+74,5,epidemic,n.,流行病,The epidemic spread rapidly.,疫情迅速蔓延。
+75,5,obesity,n.,肥胖,Obesity rates rose among children.,儿童肥胖率上升了。
+76,5,immune system,n.,免疫系统,Sleep supports the immune system.,睡眠有助于免疫系统发挥作用。
+77,5,prevention,n.,预防,Prevention is cheaper than treatment.,预防比治疗更便宜。
+78,5,physician,n.,医生,Physicians recommend regular exercise.,医生建议定期锻炼。
+79,5,surgeon,n.,外科医生,The surgeon performed the operation.,外科医生完成了手术。
+80,5,pharmaceutical,adj.,制药的,Pharmaceutical companies fund research.,制药公司资助研究。
+81,5,therapy,n.,治疗,Physical therapy aids recovery.,物理治疗有助于康复。
+82,5,rehabilitation,n.,康复,Rehabilitation restored mobility.,康复治疗恢复了行动能力。
+83,5,vaccination,n.,疫苗接种,Vaccination reduced infection rates.,疫苗接种降低了感染率。
+84,5,well-being,n.,福祉,Work-life balance improves well-being.,工作与生活的平衡能提升幸福感。
+85,5,counseling,n.,咨询辅导,Schools offer counseling services.,学校提供心理咨询服务。
+86,5,resilience,n.,韧性,Resilience helps cope with setbacks.,韧性有助于应对挫折。
+87,5,sedentary,adj.,久坐的,Sedentary lifestyles raise disease risk.,久坐的生活方式会增加患病风险。
+88,5,sanitation,n.,卫生设施,Poor sanitation spreads disease.,卫生条件差会传播疾病。
+89,5,nutrient,n.,营养素,Vegetables provide essential nutrients.,蔬菜提供必需营养素。
+90,5,intake,n.,摄入量,Sugar intake should be limited.,应限制糖分摄入。
+91,6,breakthrough,n.,突破,The team announced a major breakthrough.,该团队宣布了一项重大突破。
+92,6,connectivity,n.,连接性,Rural connectivity remains limited.,农村地区的网络连接仍然有限。
+93,6,platform,n.,平台,Social platforms influence public opinion.,社交平台影响公众舆论。
+94,6,viral,adj.,病毒式传播的,The video went viral overnight.,这段视频一夜之间爆红。
+95,6,surveillance,n.,监控,Surveillance raises privacy concerns.,监控引发了隐私担忧。
+96,6,user-friendly,adj.,易于使用的,User-friendly design attracts customers.,用户友好的设计吸引顾客。
+97,6,disrupt,v.,颠覆,Ride apps disrupted traditional taxis.,网约车应用冲击了传统出租车行业。
+98,6,obsolete,adj.,过时的,Old skills may become obsolete.,旧技能可能会过时。
+99,6,efficiency,n.,效率,Technology improves production efficiency.,技术提高了生产效率。
+100,6,patent,n.,专利,The firm filed a patent application.,该公司提交了专利申请。

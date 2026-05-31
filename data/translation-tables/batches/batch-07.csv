@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+301,18,physics,n.,物理学,Physics explains motion and energy.,物理学解释运动和能量。
+302,18,laboratory,n.,实验室,The laboratory meets safety standards.,该实验室符合安全标准。
+303,18,specimen,n.,标本,Specimens were stored frozen.,这些标本被冷冻保存。
+304,18,apparatus,n.,仪器,Special apparatus measured pressure.,专用仪器测量了压力。
+305,18,synthesis,n.,合成,Protein synthesis occurs in cells.,蛋白质合成发生在细胞中。
+306,18,formulation,n.,配方,The formulation was patented.,该配方已获得专利。
+307,18,breakthrough,n.,突破,The vaccine was a major breakthrough.,这种疫苗是一项重大突破。
+308,18,patent,n.,专利,The company filed a patent.,该公司申请了一项专利。
+309,18,replicate,v.,复制/重复验证,Other labs failed to replicate results.,其他实验室未能重复该结果。
+310,18,theoretical,adj.,理论的,Theoretical models need testing.,理论模型需要检验。
+311,18,peer review,n.,同行评审,Peer review ensures quality.,同行评审确保质量。
+312,19,cognition,n.,认知,Sleep affects cognition.,睡眠会影响认知能力。
+313,19,motivation,n.,动机,Rewards boost motivation.,奖励能增强动力。
+314,19,instinct,n.,本能,Survival instinct drives decisions.,求生本能驱动决策。
+315,19,reinforcement,n.,强化,Praise provides positive reinforcement.,表扬提供积极强化。
+316,19,trauma,n.,创伤,Trauma requires professional care.,创伤需要专业护理。
+317,19,self-esteem,n.,自尊,Praise builds self-esteem.,表扬有助于建立自尊。
+318,19,temperament,n.,气质,Temperament influences relationships.,性情会影响人际关系。
+319,19,phobia,n.,恐惧症,Phobias may require therapy.,恐惧症可能需要治疗。
+320,19,stereotype,n.,刻板印象,Stereotypes oversimplify groups.,刻板印象过度简化群体特征。
+321,19,aggression,n.,攻击性,Violent games may increase aggression.,暴力游戏可能会增加攻击性。
+322,19,attachment,n.,依恋,Secure attachment supports development.,安全型依恋有助于发展。
+323,19,therapy,n.,治疗,Therapy helped manage anxiety.,治疗帮助控制焦虑。
+324,19,counseling,n.,咨询,Schools offer free counseling.,学校提供免费心理咨询。
+325,19,symptom,n.,症状,Symptoms appeared gradually.,症状逐渐出现。
+326,19,disorder,n.,障碍,The disorder is treatable.,这种疾病是可以治疗的。
+327,19,placebo,n.,安慰剂,Placebos affected reported pain.,安慰剂影响了报告中的疼痛感受。
+328,20,nuclear family,n.,核心家庭,Nuclear families remain common.,核心家庭仍然很常见。
+329,20,single-parent,adj.,单亲的,Single-parent households increased.,单亲家庭数量有所增加。
+330,20,upbringing,n.,教养,Upbringing shapes values.,成长环境塑造价值观。
+331,20,sibling,n.,兄弟姐妹,Siblings learn to cooperate.,兄弟姐妹学习合作。
+332,20,nurture,v./n.,养育,Parents nurture curiosity.,父母培养好奇心。
+333,20,permissive,adj.,纵容的,Permissive parenting lacks boundaries.,放任型教育缺乏界限。
+334,20,toddler,n.,学步儿童,Toddlers learn through play.,幼儿通过玩耍学习。
+335,20,milestone,n.,里程碑,Walking is an early milestone.,行走是早期发展的一个里程碑。
+336,20,generation gap,n.,代沟,Technology widens the generation gap.,科技扩大了代沟。
+337,20,peer pressure,n.,同辈压力,Peer pressure influences choices.,同伴压力会影响选择。
+338,20,rebellion,n.,叛逆,Teen rebellion is often temporary.,青少年叛逆通常只是暂时的。
+339,20,identity,n.,身份认同,Youth explore cultural identity.,年轻人探索文化认同。
+340,20,delinquency,n.,少年犯罪,Poverty correlates with delinquency.,贫困与青少年犯罪有关。
+341,21,fraud,n.,欺诈,Online fraud increased sharply.,网络诈骗大幅增加。
+342,21,vandalism,n.,故意破坏,Vandalism damaged public art.,故意破坏行为损坏了公共艺术品。
+343,21,defendant,n.,被告,The defendant pleaded not guilty.,被告表示不认罪。
+344,21,plaintiff,n.,原告,The plaintiff sought damages.,原告寻求赔偿。
+345,21,testimony,n.,证词,Witness testimony contradicted reports.,证人证词与报告相矛盾。
+346,21,bail,n.,保释,The judge denied bail.,法官拒绝保释。
+347,21,parole,n.,假释,Parole conditions were strict.,假释条件十分严格。
+348,21,probation,n.,缓刑,Offenders served probation at home.,违法者在家中接受缓刑监管。
+349,21,acquittal,n.,无罪释放,The acquittal sparked debate.,无罪判决引发了争论。
+350,21,surveillance,n.,监视,Street surveillance deterred crime.,街头监控对犯罪起到了震慑作用。

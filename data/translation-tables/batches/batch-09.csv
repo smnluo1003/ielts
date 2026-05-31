@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+401,24,typhoon,n.,台风,Typhoons strike coastal cities.,台风袭击沿海城市。
+402,24,tsunami,n.,海啸,The tsunami destroyed ports.,海啸摧毁了港口。
+403,24,seismic,adj.,地震的,Seismic activity increased.,地震活动有所增加。
+404,24,magnitude,n.,震级/规模,The quake reached magnitude 7.,这次地震达到了7级。
+405,24,relief effort,n.,救援行动,Relief efforts reached remote areas.,救援行动到达了偏远地区。
+406,24,hemisphere,n.,半球,The southern hemisphere seasons differ.,南半球的季节与北半球不同。
+407,24,tropics,n.,热带,The tropics receive heavy rain.,热带地区降雨充沛。
+408,24,remote,adj.,偏远的,Remote villages lack hospitals.,偏远村庄缺乏医院。
+409,25,renaissance,n.,文艺复兴,The Renaissance revived arts.,文艺复兴复兴了艺术。
+410,25,prehistoric,adj.,史前的,Prehistoric tools were discovered.,人们发现了史前工具。
+411,25,dynasty,n.,朝代,The dynasty ruled for 300 years.,这个王朝统治了300年。
+412,25,revolution,n.,革命,The revolution changed governance.,这场革命改变了治理方式。
+413,25,uprising,n.,起义,The uprising was suppressed.,起义被镇压了。
+414,25,rebellion,n.,叛乱,Rebellion spread across provinces.,叛乱蔓延到各省。
+415,25,treaty,n.,条约,The treaty ended the war.,该条约结束了战争。
+416,25,inscription,n.,铭文,The inscription dates to 500 BC.,这段铭文可追溯到公元前500年。
+417,25,manuscript,n.,手稿,The manuscript survived fire.,这份手稿在火灾后保存了下来。
+418,25,preservation,n.,保存,Preservation protects fragile texts.,保护工作能维护脆弱的文献。
+419,25,secularization,n.,世俗化,Secularization reduced church power.,世俗化削弱了教会权力。
+420,25,suffrage,n.,选举权,Universal suffrage arrived late.,普选权来得较晚。
+421,25,legacy,n.,遗产/遗留,The leader left a mixed legacy.,这位领导人留下了复杂的历史遗产。
+422,26,galaxy,n.,星系,Our galaxy contains billions of stars.,我们的星系包含数十亿颗恒星。
+423,26,orbit,n./v.,轨道,Planets orbit the sun.,行星围绕太阳运行。
+424,26,telescope,n.,望远镜,Telescopes reveal distant objects.,望远镜揭示了遥远的天体。
+425,26,radiation,n.,辐射,Radiation levels were measured.,辐射水平已被测量。
+426,26,spacecraft,n.,航天器,The spacecraft entered orbit.,这艘航天器进入了轨道。
+427,26,launch,n./v.,发射,The launch was delayed.,发射被推迟了。
+428,26,mission,n.,任务,The mission collected samples.,此次任务采集了样本。
+429,26,probe,n.,探测器,Probes reached distant planets.,探测器到达了遥远的行星。
+430,26,zero gravity,n.,零重力,Zero gravity affects muscles.,失重会影响肌肉。
+431,26,exploration,n.,探索,Ocean exploration lags behind space.,海洋探索落后于太空探索。
+432,26,expedition,n.,考察/远征,The expedition mapped reefs.,探险队绘制了珊瑚礁地图。
+433,26,breakthrough,n.,突破,The discovery was a breakthrough.,这项发现是一项重大突破。
+434,26,observation,n.,观察,Observations confirmed the theory.,观测结果证实了该理论。
+435,26,specimen,n.,样本,Specimens were returned to Earth.,这些标本被带回了地球。
+436,26,phenomenon,n.,现象,The aurora is a natural phenomenon.,极光是一种自然现象。
+437,26,extraterrestrial,adj.,地外的,Scientists search for extraterrestrial life.,科学家正在寻找地外生命。
+438,26,sustainable exploration,n.,可持续探索,Sustainable exploration limits debris.,可持续探索能够限制碎片产生。
+439,26,space debris,n.,太空碎片,Space debris threatens satellites.,太空垃圾威胁着卫星。
+440,26,privatization,n.,私有化,Privatization of space travel grew.,太空旅行的私有化不断增长。
+441,27,raw material,n.,原材料,Raw material costs rose.,原材料成本上涨了。
+442,27,quality control,n.,质量控制,Quality control prevents defects.,质量控制可以防止缺陷。
+443,27,textile,n.,纺织业,Textile exports fell.,纺织品出口下降了。
+444,27,steel,n.,钢铁,Steel production requires coal.,钢铁生产需要煤炭。
+445,27,pharmaceutical,adj.,制药的,Pharmaceutical firms invest heavily.,制药公司投入巨资。
+446,27,refinery,n.,精炼厂,The refinery processes crude oil.,炼油厂加工原油。
+447,27,robotics,n.,机器人技术,Robotics improved precision.,机器人技术提高了精度。
+448,27,productivity,n.,生产力,Productivity rose after training.,培训后生产率提高了。
+449,27,optimize,v.,优化,Software optimizes routes.,软件优化运输路线。
+450,27,maintenance,n.,维护,Regular maintenance prevents breakdowns.,定期维护可防止故障。

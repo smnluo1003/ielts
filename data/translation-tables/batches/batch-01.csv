@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+1,1,increase,v.,增加,Sales increased by 20% last year.,去年销售额增长了20%。
+2,1,rise,v./n.,上升,Unemployment rose steadily over the decade.,失业率在十年间稳步上升。
+3,1,grow,v.,增长,The population grew rapidly in urban areas.,城市地区的人口迅速增长。
+4,1,expand,v.,扩大,The company expanded its overseas market.,该公司扩大了海外市场。
+5,1,decline,v./n.,下降,Student numbers declined after 2010.,2010年后学生人数下降了。
+6,1,drop,v.,下跌,Temperatures dropped below zero.,气温降到了零度以下。
+7,1,fall,v.,下降,Profits fell during the recession.,经济衰退期间利润下滑。
+8,1,plunge,v.,骤降,Share prices plunged overnight.,股价一夜之间暴跌。
+9,1,shrink,v.,收缩,The workforce shrank by 15%.,劳动力规模缩减了15%。
+10,1,diminish,v.,减弱/减少,Public interest diminished over time.,公众兴趣随着时间推移而减弱。
+11,1,fluctuate,v.,波动,Oil prices fluctuated throughout the year.,油价全年持续波动。
+12,1,stabilize,v.,稳定,The economy stabilized in the second quarter.,经济在第二季度趋于稳定。
+13,1,plateau,n./v.,达到平台期,"Sales plateaued at around 10,000 units.",销量稳定在约一万件。
+14,1,vary,v.,变化,Results vary considerably between regions.,各地区之间的结果差异很大。
+15,1,oscillate,v.,振荡,Rates oscillated between 3% and 5%.,利率在3%到5%之间波动。
+16,1,peak,n./v.,达到峰值,Tourism peaked in August.,旅游业在八月达到峰值。
+17,1,slightly,adv.,轻微地,The rate increased slightly.,这一比率略有上升。
+18,1,dramatically,adv.,急剧地,Usage grew dramatically online.,在线使用量大幅增长。
+19,1,marginally,adv.,略微,Profits improved marginally.,利润略有改善。
+20,1,moderately,adv.,适度地,Prices rose moderately.,价格适度上涨。
+21,2,analyze,v.,分析,Researchers analyzed the survey data.,研究人员分析了调查数据。
+22,2,demonstrate,v.,证明/展示,The chart demonstrates a clear trend.,图表显示了一个明显趋势。
+23,2,reveal,v.,揭示,The study revealed unexpected results.,这项研究揭示了意想不到的结果。
+24,2,illustrate,v.,说明,This example illustrates the main point.,这个例子说明了主要观点。
+25,2,highlight,v.,强调,The report highlights key risks.,报告强调了关键风险。
+26,2,imply,v.,暗示,The data imply growing inequality.,这些数据表明不平等正在加剧。
+27,2,cause,v./n.,导致/原因,Pollution can cause health problems.,污染会导致健康问题。
+28,2,trigger,v.,引发,The event triggered public debate.,该事件引发了公众讨论。
+29,2,lead to,v.,导致,Poor diet may lead to disease.,不良饮食可能导致疾病。
+30,2,result in,v.,造成,The policy resulted in higher taxes.,这项政策导致税收增加。
+31,2,impact,n./v.,影响,Tourism has a major impact on the economy.,旅游业对经济有重大影响。
+32,2,influence,v./n.,影响,Parents influence children's choices.,父母会影响孩子的选择。
+33,2,conversely,adv.,相反地,"Urban incomes rose; conversely, rural incomes fell.",城市收入上升；相反，农村收入下降。
+34,2,consequently,adv.,因此,"Rules tightened; consequently, emissions fell.",规定收紧了；因此排放量下降了。
+35,2,similarly,adv.,同样地,"Similarly, other countries adopted the policy.",同样，其他国家也采用了这项政策。
+36,2,overall,adv.,总体而言,"Overall, the trend is positive.",总体而言，这一趋势是积极的。
+37,2,argue,v.,论证,Some experts argue that AI will replace jobs.,一些专家认为人工智能将取代工作岗位。
+38,2,maintain,v.,坚持认为,The author maintains that education is key.,作者坚持认为教育是关键。
+39,2,emphasize,v.,强调,The essay emphasizes equal opportunity.,这篇文章强调机会平等。
+40,2,oppose,v.,反对,Residents oppose the new airport.,居民反对新机场建设。
+41,2,justify,v.,证明…合理,The paper justifies stricter regulation.,该论文为更严格的监管提供了理由。
+42,3,curriculum,n.,课程,The curriculum includes science and arts.,课程包括科学和艺术。
+43,3,syllabus,n.,教学大纲,Teachers follow the official syllabus.,教师遵循官方教学大纲。
+44,3,compulsory,adj.,义务的/强制的,Primary schooling is compulsory.,小学教育是义务教育。
+45,3,numeracy,n.,计算能力,Numeracy skills improve employability.,计算能力有助于提高就业能力。
+46,3,enrollment,n.,注册入学,University enrollment has increased.,大学入学人数有所增加。
+47,3,rote learning,n.,死记硬背,Rote learning limits deep understanding.,死记硬背限制了深入理解。
+48,3,critical thinking,n.,批判性思维,Schools should foster critical thinking.,学校应培养批判性思维。
+49,3,self-directed,adj.,自主的,Self-directed study suits mature learners.,自主学习适合成熟的学习者。
+50,3,feedback,n.,反馈,Timely feedback improves performance.,及时反馈能提高表现。

@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+201,12,carry out a survey,v.,进行调研,We carried out a survey of 500 people.,我们对500人进行了调查。
+202,12,pose a threat,v.,构成威胁,Pollution poses a threat to health.,污染对健康构成威胁。
+203,12,meet demand,v.,满足需求,Supply must meet demand.,供给必须满足需求。
+204,12,play a role,v.,发挥作用,Technology plays a role in education.,技术在教育中发挥作用。
+205,12,take into account,v.,考虑到,Plans must take into account costs.,计划必须考虑成本。
+206,13,undertake,v.,承担/从事,The team undertook extensive fieldwork.,该团队进行了广泛的实地调查。
+207,13,implement,v.,实施,Schools implemented the new policy.,学校实施了这项新政策。
+208,13,assess,v.,评定,Teachers assess student progress regularly.,教师定期评估学生的进步情况。
+209,13,investigate,v.,调查,Police investigated the incident.,警方调查了这起事件。
+210,13,examine,v.,检查/研究,The report examines urban poverty.,该报告研究了城市贫困问题。
+211,13,explore,v.,探讨,The essay explores cultural identity.,这篇文章探讨了文化认同。
+212,13,identify,v.,识别,Researchers identified key risk factors.,研究人员确定了关键风险因素。
+213,13,obtain,v.,获得,Participants obtained consent forms.,参与者获得了同意书。
+214,13,derive,v.,源于/获得,The term derives from Latin.,这个术语源自拉丁语。
+215,13,generate,v.,产生,Wind turbines generate electricity.,风力涡轮机发电。
+216,13,produce,v.,生产/引起,The factory produces medical devices.,这家工厂生产医疗设备。
+217,13,transform,v.,转变,Technology transformed communication.,技术改变了沟通方式。
+218,13,adjust,v.,调整,Users can adjust the settings.,用户可以调整设置。
+219,13,retain,v.,保留,The law retains existing rights.,该法律保留了现有权利。
+220,13,restore,v.,恢复,Volunteers restored the wetland.,志愿者修复了这片湿地。
+221,13,require,v.,需要,The course requires weekly essays.,这门课程要求每周写论文。
+222,13,prohibit,v.,禁止,Smoking is prohibited indoors.,室内禁止吸烟。
+223,13,permit,v.,允许,Regulations permit limited fishing.,法规允许有限度的捕鱼。
+224,13,exclude,v.,排除,The sample excludes minors.,样本不包括未成年人。
+225,13,comprise,v.,包含/组成,The panel comprises ten experts.,该委员会由十位专家组成。
+226,14,concept,n.,概念,The concept of fairness varies culturally.,公平这一概念因文化而异。
+227,14,context,n.,背景/语境,Words change meaning in context.,词语的含义会随着语境而变化。
+228,14,element,n.,要素,Trust is a vital element.,信任是一个重要因素。
+229,14,aspect,n.,方面,We discuss every aspect of migration.,我们讨论移民问题的各个方面。
+230,14,dimension,n.,维度,The study adds a social dimension.,这项研究增加了一个社会维度。
+231,14,mechanism,n.,机制,The immune mechanism protects the body.,免疫机制保护人体。
+232,14,phenomenon,n.,现象,Urbanization is a global phenomenon.,城市化是一种全球现象。
+233,14,circumstance,n.,情况,"Under normal circumstances, fees apply.",在正常情况下，需要支付费用。
+234,14,consequence,n.,后果,Pollution has serious consequences.,污染会带来严重后果。
+235,14,implication,n.,含义/影响,The findings have policy implications.,这些发现对政策制定具有启示意义。
+236,14,characteristic,n.,特点,Patience is a desirable characteristic.,耐心是一种可贵的品质。
+237,14,sector,n.,部门,The service sector expanded.,服务业扩大了规模。
+238,14,scope,n.,范围,The scope of the study is limited.,这项研究的范围有限。
+239,14,capacity,n.,能力/容量,"Stadium capacity is 50,000.",体育场可容纳五万人。
+240,14,resource,n.,资源,Water is a scarce resource.,水是一种稀缺资源。
+241,14,asset,n.,资产,Skills are valuable assets.,技能是宝贵的资产。
+242,14,network,n.,网络,Social networks influence opinions.,社交网络影响人们的观点。
+243,14,priority,n.,优先事项,Safety remains the top priority.,安全始终是首要任务。
+244,15,crop,n.,作物,Wheat is a major crop.,小麦是一种主要农作物。
+245,15,fertilizer,n.,肥料,Organic fertilizer improves soil.,有机肥料改善土壤。
+246,15,pesticide,n.,农药,Pesticides protect crops from insects.,农药保护农作物免受昆虫侵害。
+247,15,calorie,n.,卡路里,Soft drinks contain empty calories.,软饮料含有空热量。
+248,15,organic,adj.,有机的,Organic farms avoid chemicals.,有机农场避免使用化学品。
+249,15,processed,adj.,加工的,Processed foods contain additives.,加工食品含有添加剂。
+250,15,preservative,n.,防腐剂,Preservatives extend shelf life.,防腐剂延长保质期。

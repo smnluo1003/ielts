@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+101,6,virtual reality,n.,虚拟现实,Virtual reality aids medical training.,虚拟现实有助于医学培训。
+102,6,transparency,n.,透明,Transparency builds public trust.,透明度能够建立公众信任。
+103,6,accessibility,n.,可及性,Web accessibility helps disabled users.,网页无障碍设计帮助残障用户。
+104,6,digital divide,n.,数字鸿沟,The digital divide widens inequality.,数字鸿沟加剧了不平等。
+105,6,technological dependence,n.,技术依赖,Technological dependence worries educators.,技术依赖令教育工作者担忧。
+106,7,urbanization,n.,城市化,Urbanization accelerated in Asia.,城市化在亚洲加速发展。
+107,7,community,n.,社区,Strong communities reduce crime.,强大的社区能够减少犯罪。
+108,7,cohesion,n.,凝聚力,Social cohesion supports stability.,社会凝聚力有助于稳定。
+109,7,heritage,n.,遗产,UNESCO protects cultural heritage.,联合国教科文组织保护文化遗产。
+110,7,preservation,n.,保护,Preservation of dialects is debated.,方言保护问题存在争议。
+111,7,ritual,n.,仪式,Rituals strengthen group identity.,仪式强化群体认同感。
+112,7,stereotype,n.,刻板印象,Stereotypes distort public debate.,刻板印象会扭曲公共讨论。
+113,7,poverty,n.,贫困,Programs aim to alleviate poverty.,这些项目旨在减轻贫困。
+114,7,welfare,n.,福利,Welfare systems vary by country.,福利制度因国家而异。
+115,7,volunteer,n./v.,志愿者/志愿,Volunteers support food banks.,志愿者为食品银行提供支持。
+116,7,philanthropy,n.,慈善,Philanthropy funds medical research.,慈善事业资助医学研究。
+117,7,public opinion,n.,舆论,Polls measure public opinion.,民意调查衡量公众意见。
+118,7,propaganda,n.,宣传,Propaganda shaped wartime attitudes.,宣传影响了战时态度。
+119,7,sensational,adj.,耸人听闻的,Sensational headlines attract clicks.,耸人听闻的标题吸引点击。
+120,7,broadcast,v.,广播,The ceremony was broadcast live.,仪式进行了现场直播。
+121,7,circulate,v.,传播,Rumors circulated on social media.,谣言在社交媒体上传播。
+122,8,unemployment,n.,失业,Youth unemployment remains high.,青年失业率仍然很高。
+123,8,workforce,n.,劳动力,The workforce is becoming more diverse.,劳动力队伍正变得更加多元化。
+124,8,resign,v.,辞职,She resigned for personal reasons.,她因个人原因辞职。
+125,8,remuneration,n.,报酬,Remuneration includes bonuses.,薪酬包括奖金。
+126,8,recession,n.,经济衰退,The recession reduced consumer spending.,经济衰退减少了消费者支出。
+127,8,tariff,n.,关税,Tariffs raised import costs.,关税提高了进口成本。
+128,8,trade deficit,n.,贸易逆差,The trade deficit widened.,贸易逆差扩大了。
+129,8,outsourcing,n.,外包,Outsourcing cut production costs.,外包降低了生产成本。
+130,8,supply chain,n.,供应链,Supply chains disrupted during crises.,供应链在危机期间受到干扰。
+131,8,protectionism,n.,贸易保护主义,Protectionism limits free trade.,保护主义限制自由贸易。
+132,8,monopoly,n.,垄断,Regulators broke up the monopoly.,监管机构拆分了该垄断企业。
+133,8,revenue,n.,收入,Revenue exceeded forecasts.,收入超过了预期。
+134,8,profit margin,n.,利润率,Profit margins narrowed.,利润率缩小了。
+135,8,merger,n.,合并,The merger created a giant firm.,此次合并造就了一家巨头企业。
+136,8,acquisition,n.,收购,The acquisition expanded market share.,此次收购扩大了市场份额。
+137,8,stakeholder,n.,利益相关方,Stakeholders demand transparency.,利益相关者要求提高透明度。
+138,8,productivity,n.,生产力,Training raised productivity.,培训提高了生产力。
+139,9,enforce,v.,执行,Police enforce traffic laws.,警方执行交通法规。
+140,9,legislate,v.,立法,Parliament legislated on data use.,议会就数据使用立法。
+141,9,jurisdiction,n.,司法管辖权,The case falls under local jurisdiction.,该案件属于当地司法管辖范围。
+142,9,verdict,n.,裁决,The jury reached a guilty verdict.,陪审团作出了有罪裁决。
+143,9,penalty,n.,处罚,Penalties for theft increased.,盗窃的处罚加重了。
+144,9,constitutional,adj.,宪法的,The court ruled it unconstitutional.,法院裁定其违宪。
+145,9,privacy,n.,隐私,Privacy laws restrict data sharing.,隐私法限制数据共享。
+146,9,consent,n.,同意,Patients must give informed consent.,患者必须给予知情同意。
+147,9,asylum,n.,庇护,Refugees sought political asylum.,难民寻求政治庇护。
+148,9,surveillance,n.,监控,Public surveillance deters crime.,公共监控能够震慑犯罪。
+149,9,transparency,n.,透明,Transparency reduces corruption.,透明度有助于减少腐败。
+150,9,ratify,v.,批准,Senators ratified the treaty.,参议员批准了该条约。

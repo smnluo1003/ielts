@@ -1,0 +1,10 @@
+你是专业的英中翻译。下面是一张 CSV 表格，请为每一行填写 example_zh 列（英文例句 example_en 的中文译文）。
+
+要求：
+1. 只翻译 example_en 列的英文例句，不要改其他列
+2. 译文自然、准确，适合雅思学习场景
+3. 输出完整 CSV，保留表头：id,stage,word,pos,meaning_zh,example_en,example_zh
+4. example_zh 列填中文，若字段含逗号请用双引号包裹
+5. 不要省略任何一行
+
+输入文件：example-zh-pending.csv 或 batches/batch-XX.csv

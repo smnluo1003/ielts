@@ -1,0 +1,51 @@
+id,stage,word,pos,meaning_zh,example_en,example_zh
+351,21,patrol,n./v.,巡逻,Officers patrol the neighborhood.,警员在社区巡逻。
+352,21,detain,v.,拘留,Police detained two suspects.,警方拘留了两名嫌疑人。
+353,21,sentence,n./v.,判决,The judge sentenced him to five years.,法官判处他五年监禁。
+354,21,rehabilitation,n.,改造/康复,Prisons focus on rehabilitation.,监狱注重改造。
+355,21,recidivism,n.,再犯,Programs aim to reduce recidivism.,这些项目旨在降低再犯率。
+356,21,jurisdiction,n.,司法管辖区,The case falls under federal jurisdiction.,该案件属于联邦管辖范围。
+357,21,statute,n.,法令,The statute took effect in January.,该法规于一月生效。
+358,21,amendment,n.,修正案,The amendment protected privacy.,该修正案保护了隐私。
+359,21,due process,n.,正当程序,Trials must follow due process.,审判必须遵循正当程序。
+360,21,wrongful conviction,n.,错判,Wrongful convictions were overturned.,错误定罪被推翻了。
+361,22,correspondent,n.,记者,War correspondents face danger.,战地记者面临危险。
+362,22,editorial,n.,社论,The editorial criticized the policy.,这篇社论批评了该政策。
+363,22,circulation,n.,发行量,Print circulation declined.,纸质媒体发行量下降了。
+364,22,tabloid,n.,小报,Tabloids focus on celebrity gossip.,小报关注名人八卦。
+365,22,viral content,n.,病毒式内容,Viral content spreads in hours.,爆红内容会在数小时内传播开来。
+366,22,engagement,n.,互动,Posts with images boost engagement.,带图片的帖子能提高互动率。
+367,22,streaming,n.,流媒体,Streaming replaced cable TV.,流媒体取代了有线电视。
+368,22,podcast,n.,播客,Podcasts reach niche audiences.,播客能够触达小众受众。
+369,22,subscriber,n.,订阅者,Subscribers access premium content.,订阅者可以访问优质内容。
+370,22,rhetoric,n.,修辞,Political rhetoric inflamed tensions.,政治言论加剧了紧张局势。
+371,22,persuasive,adj.,有说服力的,Persuasive essays use evidence.,议论文使用证据进行论证。
+372,22,sensationalism,n.,耸人听闻,Sensationalism distorts facts.,耸人听闻的报道会歪曲事实。
+373,22,propaganda,n.,宣传,Wartime propaganda shaped opinion.,战时宣传塑造了公众舆论。
+374,22,credibility,n.,可信度,Sources lost credibility.,这些消息来源失去了公信力。
+375,22,articulate,v.,清楚表达,She articulated her concerns clearly.,她清晰地表达了自己的担忧。
+376,22,eloquent,adj.,雄辩的,The speaker gave an eloquent address.,演讲者发表了一场雄辩的演说。
+377,22,dialect,n.,方言,Regional dialects enrich culture.,地方方言丰富了文化。
+378,22,translate,v.,翻译,Software cannot fully translate nuance.,软件无法完全翻译其中的细微含义。
+379,22,nuance,n.,细微差别,Translation loses cultural nuance.,翻译会丢失文化层面的细微差别。
+380,23,brand,n.,品牌,Strong brands command loyalty.,强势品牌能够赢得忠诚度。
+381,23,retail,n./adj.,零售,Retail sales rose online.,线上零售销售额上升了。
+382,23,wholesale,n./adj.,批发,Wholesale prices fell.,批发价格下降了。
+383,23,niche,n.,细分市场,The firm targets a niche market.,该公司瞄准细分市场。
+384,23,reputation,n.,声誉,Reputation takes years to build.,声誉需要多年才能建立。
+385,23,trademark,n.,商标,The logo is a registered trademark.,该标志是注册商标。
+386,23,campaign,n.,活动,The campaign raised awareness.,这场活动提高了公众意识。
+387,23,promotion,n.,促销,Promotions increased foot traffic.,促销活动增加了客流量。
+388,23,persuasion,n.,说服,Persuasion techniques vary by medium.,劝服技巧因媒介而异。
+389,23,bargain,n.,便宜货,Shoppers hunt for bargains.,购物者四处寻找便宜货。
+390,23,warranty,n.,保修,The warranty covers two years.,保修期为两年。
+391,23,checkout,n.,结账,One-click checkout boosts sales.,一键结账促进了销售。
+392,23,personalization,n.,个性化,Personalization improves conversion.,个性化服务提高了转化率。
+393,23,subscription model,n.,订阅模式,The subscription model ensures revenue.,订阅模式确保了收入。
+394,24,terrain,n.,地形,Rough terrain slowed rescue.,崎岖地形减缓了救援速度。
+395,24,plateau,n.,高原,The plateau receives little rain.,该高原降雨很少。
+396,24,peninsula,n.,半岛,The peninsula juts into the sea.,这座半岛伸入海中。
+397,24,delta,n.,三角洲,The river delta is fertile.,河流三角洲土地肥沃。
+398,24,basin,n.,盆地/流域,The basin collects rainwater.,盆地汇集雨水。
+399,24,strait,n.,海峡,Ships pass through the strait.,船只通过这条海峡。
+400,24,precipitation,n.,降水,Precipitation increased in spring.,春季降水量增加了。

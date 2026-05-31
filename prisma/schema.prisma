@@ -1,0 +1,136 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum ModuleType {
+  VOCABULARY
+  WRITING
+  LISTENING
+}
+
+model User {
+  id           String         @id @default(cuid())
+  email        String         @unique
+  name         String
+  passwordHash String
+  createdAt    DateTime       @default(now())
+  progress        UserProgress[]
+  testResults     TestResult[]
+  flashcardReviews FlashcardReview[]
+}
+
+model Stage {
+  id          String     @id @default(cuid())
+  module      ModuleType
+  level       Int
+  title       String
+  description String
+  content     String
+  passScore   Int        @default(70)
+  lessons     Lesson[]
+  questions   Question[]
+  vocabWords  VocabWord[]
+  dictationSentences DictationSentence[]
+
+  @@unique([module, level])
+}
+
+model DictationSentence {
+  id          String @id @default(cuid())
+  stageId     String
+  order       Int
+  sentence    String
+  exampleZh   String?
+  hintZh      String?
+  focusWord   String?
+  audioSlug   String
+  explanation String?
+  stage       Stage  @relation(fields: [stageId], references: [id], onDelete: Cascade)
+
+  @@unique([stageId, order])
+}
+
+model VocabWord {
+  id            String   @id @default(cuid())
+  stageId       String
+  order         Int
+  word          String
+  phonetic      String?
+  partOfSpeech  String?
+  meaningZh     String
+  meaningEn     String?
+  example       String?
+  exampleZh     String?
+  collocations  String?
+  audioSlug     String?
+  breakdown     String?
+  stage         Stage    @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  flashReviews  FlashcardReview[]
+
+  @@unique([stageId, order])
+  @@index([word])
+}
+
+model FlashcardReview {
+  id          String   @id @default(cuid())
+  userId      String
+  vocabWordId String
+  status      String   @default("NEW")
+  updatedAt   DateTime @updatedAt
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabWord   VocabWord @relation(fields: [vocabWordId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, vocabWordId])
+}
+
+model Lesson {
+  id      String @id @default(cuid())
+  stageId String
+  order   Int
+  title   String
+  body    String
+  example String?
+  stage   Stage  @relation(fields: [stageId], references: [id], onDelete: Cascade)
+
+  @@unique([stageId, order])
+}
+
+model Question {
+  id            String @id @default(cuid())
+  stageId       String
+  order         Int
+  prompt        String
+  options       String?
+  correctAnswer String
+  explanation   String?
+  stage         Stage  @relation(fields: [stageId], references: [id], onDelete: Cascade)
+
+  @@unique([stageId, order])
+}
+
+model UserProgress {
+  id              String     @id @default(cuid())
+  userId          String
+  module          ModuleType
+  currentLevel    Int        @default(1)
+  lessonsCompleted Int       @default(0)
+  user            User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, module])
+}
+
+model TestResult {
+  id        String     @id @default(cuid())
+  userId    String
+  module    ModuleType
+  level     Int
+  score     Int
+  passed    Boolean
+  createdAt DateTime   @default(now())
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
